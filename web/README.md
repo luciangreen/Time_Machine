@@ -67,6 +67,30 @@ to install it as a PWA.
 
 ---
 
+## Initialise time saving simulation for use
+
+This button is under **Become immortal.** It breasons out 16,000 breasonings (200 high distinctions) for each of nine Experience events, 144,000 breasonings in all, and shows each line when they are done:
+
+1. Real time travel (skip 24-hour timeport and be able to do time travel touch-ups)
+2. Reality matches experience
+3. People look like themselves
+4. Screens work
+5. Time in simulation matches reality
+6. Place is the same as reality
+7. Do simulation away from timeport
+8. 24 hours each with breasonings high distinctions
+9. Bots representing people from simulation
+
+**What it is for.** In Lucian Green's meditation practice, these events set up the Time Saving simulation, within the simulation. The Time Saving simulation is intended for catching up with assignments, having multiple lives and conducting businesses, by inserting simulated and real days between days.
+
+**What the program does.** It goes through the breasonings (the x, y and z dimensions of objects) in your browser and prints the nine lines. It does not measure or check whether an event has happened, and it does not change clocks, dates or deadlines.
+
+**Please** keep to your usual deadlines, sleep, medicines and appointments, and take the same care of yourself as always. If people, places or time seem unreal or different from usual and it worries you, stop and talk to a doctor or someone you trust.
+
+To run it as a query: `time_saving_simulation(Line, Breasonings).`
+
+---
+
 ## Available predicates
 
 | Predicate | Description |
@@ -76,6 +100,7 @@ to install it as a PWA.
 | `tm_run(N).` | Run N bc12 cycles |
 | `bc12_subset(N).` | Run N bc12 cycles (low-level entry point) |
 | `bc12.` | Run a single bc12 cycle |
+| `time_saving_simulation(Line, Breasonings).` | Initialise time saving simulation for use: 16,000 breasonings for each of nine lines |
 
 ---
 

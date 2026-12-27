@@ -124,6 +124,11 @@ halt.
 
 * Run `main.` on <a href="https://luciangreen.github.io/Time_Machine/web/">big_medit2.pl online deployment</a> to control body replacement and time travel, then meditate on these time travel transitions.
 * New: now also become immortal here or run bc12.pl.
+* New: <a href="web/README.md#initialise-time-saving-simulation-for-use">Initialise time saving simulation for use</a> button.
+
+# New - big_pedagogy1.pl
+
+* See the breasonings and high distinctions needed each hour, and run `bc12.sh` on each event in your schedule with <a href="big_pedagogy1.md">big_pedagogy1.pl</a>.
 
 # How to cure disease
 
