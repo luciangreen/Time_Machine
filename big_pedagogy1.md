@@ -1,7 +1,7 @@
 # big_pedagogy1.pl
 
 * Shows the breasonings and high distinctions (HD) needed in each hour of the day, 24 hours a day. One high distinction is 80 breasonings.
-* It breasons out each breasoning individually with <a href="bc12.md">bc12.pl</a>. One `bc12` is 16,000 breasonings, so `2 meditation` is two separate runs.
+* It breasons out each breasoning individually with <a href="bc12.md">bc12.pl</a>. One `bc12` is 16,000 breasonings, so `2 meditation` is two separate runs. What a breasoning needs (its shells) is breasoned out too, in the same multiples.
 * A count above 16,000 has more than one run each. A count below 16,000 has one full run each.
 * While it is running, it also breasons out 16,000 breasonings each second for other breasonings, and shows a notification.
 * It is in <a href="https://github.com/luciangreen/Text-to-Breasonings">Text-to-Breasonings</a>.
@@ -29,8 +29,10 @@ swipl big_pedagogy1.pl tally    # count the dictionary words in the books and ph
 # Type at the prompt
 
 ```
-meditation                 look up a count
-2 meditation               breason it out now
+meditation                 breason out 1 now, and what it needs
+2 meditation               breason out 2 now, and what they need
+2 meditation, 3 sales      several events at once
+sales pedagogy             1 of each now
 1 PM 2 meditation          add it to the schedule (every day)
 Monday 1 PM 1 essay        add it for one day of the week (or 28/12/26)
 3 sales per day            a rate: per hour, per day or per week
@@ -43,12 +45,38 @@ status, day, schedule, saved, use 1, help, quit
 
 * `saved` lists every logged version of the schedule. `use 1` brings number 1 back.
 
+* Everything you type that is a breasoning is an event. There is no look-up without breasoning out: to see counts only, open `counts.txt` or type `status`.
+* A word that is not in `counts.txt` but is in the Text to Breasonings dictionary and the books or phil, such as `music`, is an event too. Its count is 1, and it still has one full run. To give it a count, type `count music 16000`.
+* Typed events are breasoned out in the background, one after another, so you can go on typing. `quit` waits for them; Ctrl-C stops them.
+
+# Shells and multiples
+
+* The shells of an item are what it needs (shell 1), what those need (shell 2), and so on. They are in `needs.txt`.
+* Shells are breasoned out before the item, furthest shell first. Each needed item is done once, even if several items need it.
+* Everything is done in multiples of the number. For example, `2 time travel` needs meditation and mind reading, so it is six runs:
+
+```
+2 time travel = 32,000 breasonings = 400 HD
+  shell 1: 2 meditation 32,000, 2 mind reading 32,000
+  with all shells: 96,000 breasonings = 1,200 HD
+  meditation 1 of 2: 16,000 breasonings = 200 HD breasoned out (needed by time travel)
+  meditation 2 of 2: 16,000 breasonings = 200 HD breasoned out (needed by time travel)
+  mind reading 1 of 2: 16,000 breasonings = 200 HD breasoned out (needed by time travel)
+  mind reading 2 of 2: 16,000 breasonings = 200 HD breasoned out (needed by time travel)
+  time travel 1 of 2: 16,000 breasonings = 200 HD breasoned out
+  time travel 2 of 2: 16,000 breasonings = 200 HD breasoned out
+```
+
+* This is the same for typed events, scheduled events and daily items.
+* Large numbers take a while. `1 immortality` needs 14 other items, so it is 15 runs, and `2 immortality` is 30.
+* The hourly table counts the items themselves. Shells are in the `breasoned out today` total, not in the table.
+
 # When breasonings are breasoned out
 
 | Breasoning | When |
 | --- | --- |
 | each item in `responsible.txt` | once a day (or its number per day), as soon as the program is running |
-| `2 meditation` typed at the prompt | now |
+| `meditation` or `2 meditation` typed at the prompt | now |
 | `1 PM 2 meditation` | 1 PM |
 | `9 AM to 5 PM 3 sales` | 9 AM |
 | `9 AM to 5 PM 3 sales per hour` | each hour from 9 AM to 4 PM |
@@ -58,7 +86,7 @@ status, day, schedule, saved, use 1, help, quit
 
 * An item in `responsible.txt` that is in today's schedule follows the schedule instead.
 * Each run is shown and logged when it has finished, such as `meditation 1 of 2: 16,000 breasonings = 200 HD breasoned out`. A run takes several seconds.
-* If you restart the program, daily items already done today are not done again.
+* If you restart the program, daily items already done today are not done again. Typed events that had not finished are not started again.
 * The program must be running at the time of a scheduled event. If the computer sleeps, events from the last 24 hours are run when it wakes.
 * If `bc12.pl` is missing or fails, it says `Not breasoned out` and does not count that run. Daily items are tried again on the next hour.
 * The status shows the total breasoned out today.
@@ -95,4 +123,4 @@ cd GitHub/Text-to-Breasonings
 swipl big_pedagogy1/run_tests.pl
 ```
 
-* Runs 200 input/output pairs, 16 lemmas and 3 exhaustive checks. See `big_pedagogy1/PROOF.md`.
+* Runs 200 input/output pairs, 20 lemmas and 3 exhaustive checks. See `big_pedagogy1/PROOF.md`.
