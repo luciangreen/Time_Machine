@@ -3,6 +3,7 @@
 * Shows the breasonings and high distinctions (HD) needed in each hour of the day, 24 hours a day. One high distinction is 80 breasonings.
 * It breasons out each breasoning individually with <a href="bc12.md">bc12.pl</a>. One `bc12` is 16,000 breasonings, so `2 meditation` is two separate runs.
 * A count above 16,000 has more than one run each. A count below 16,000 has one full run each.
+* While it is running, it also breasons out 16,000 breasonings each second for other breasonings, and shows a notification.
 * It is in <a href="https://github.com/luciangreen/Text-to-Breasonings">Text-to-Breasonings</a>.
 
 # Installation
@@ -62,6 +63,14 @@ status, day, schedule, saved, use 1, help, quit
 * If `bc12.pl` is missing or fails, it says `Not breasoned out` and does not count that run. Daily items are tried again on the next hour.
 * The status shows the total breasoned out today.
 
+# Each second, for other breasonings
+
+* At the prompt and in `watch`, it breasons out 16,000 breasonings (200 HD) each second, 960,000 each minute, for other breasonings. These are the items in `counts.txt` that are not needed today. They take turns, one each second.
+* It uses the `bc12` predicate from the <a href="web/README.md">JavaScript app</a>, because a full `bc12.pl` takes longer than a second. Daily items and events still have their own full `bc12.pl` runs.
+* The notification is in the title of the terminal window, such as `Breasoning out 16,000 for other breasonings: immortality`, so that it does not break up your typing. `watch` also prints a line each minute.
+* The status shows the total for other breasonings on its own line. It is logged each minute in `private/others-2026-12-29.log`, one file for each day.
+* Seconds missed while the computer sleeps are left out.
+
 # Files you can edit
 
 In `Text-to-Breasonings/big_pedagogy1/`. Changes are picked up while it is running.
@@ -72,7 +81,7 @@ In `Text-to-Breasonings/big_pedagogy1/`. Changes are picked up while it is runni
 | `counts.txt` | `[[breasoning1,count1],[breasoning2,count2],...]`; `200*80` may be written for 16000 |
 | `responsible.txt` | `[[name,group,relation,how many per day],...]`: body systems, people (bots) and their relation to you, and what you are responsible for |
 | `needs.txt` | `[[item,what it needs],...]`: the dependencies (shells) |
-| `folders.txt` | where `bc12.pl`, Lucian-Academy and phil are |
+| `folders.txt` | where `bc12.pl`, the JavaScript app's `bc12` (`js_bc12`), Lucian-Academy and phil are |
 
 * An item in `responsible.txt` is needed that many times per day, shared over 24 hours, unless it is in today's schedule.
 * Put real people's names in `private/responsible.txt` (same format). Git ignores `private/`, which also holds the logs: `schedules.log`, `entries.log`, `breasoned.log` and `status.log`.
@@ -86,4 +95,4 @@ cd GitHub/Text-to-Breasonings
 swipl big_pedagogy1/run_tests.pl
 ```
 
-* Runs 200 input/output pairs, 14 lemmas and 3 exhaustive checks. See `big_pedagogy1/PROOF.md`.
+* Runs 200 input/output pairs, 16 lemmas and 3 exhaustive checks. See `big_pedagogy1/PROOF.md`.
