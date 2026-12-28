@@ -126,9 +126,31 @@ halt.
 * New: now also become immortal here or run bc12.pl.
 * New: <a href="web/README.md#initialise-time-saving-simulation-for-use">Initialise time saving simulation for use</a> button.
 
-# New - big_pedagogy1.pl
+# New - Time-Saving Simulation and big_pedagogy1.pl
 
-* See the breasonings and high distinctions needed each hour, and run `bc12.sh` on each event in your schedule with <a href="big_pedagogy1.md">big_pedagogy1.pl</a>.
+* big_pedagogy1.pl is in the Text to Breasonings repo with installation and running instructions as below:
+
+```
+cd Text-to-Breasonings
+git pull
+./d-prep.sh # if not already done for folder
+swipl big_pedagogy1.pl
+```
+
+* run bc12.sh with "quantum" (multiple) breasonings indicated on each event and in the "become immortal" Javascript app in Time Machine which activates the following technologies:
+- Experience events with the simulation
+- Real time travel (skip 24-hour timeport and be able to do time travel touch-ups)
+- Reality matches experience
+- People look like themselves 
+- Screens work
+- Time in simulation matches reality
+- Place is the same as reality 
+- Do simulation away from timeport
+- 24 hours each with breasonings high distinctions
+- Bots representing people from simulation
+ 
+* as a single button "Initialise time saving simulation for use" which prepares one for the Time Saving simulation, within the simulation that allows you to catch up with assignments, have multiple lives and conduct businesses by inserting simulated and real days between days with the bc12 button.
+* See the breasonings and high distinctions needed each hour for the time-saving simulation, and run `bc12.sh` on each event in your schedule with <a href="big_pedagogy1.md">big_pedagogy1.pl</a>.
 
 # How to cure disease
 
