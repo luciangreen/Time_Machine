@@ -136,7 +136,7 @@ git pull
 swipl big_pedagogy1.pl
 ```
 
-* breason out each breasoning individually with bc12.pl, and in the "become immortal" Javascript app in Time Machine which activates the following technologies:
+* breason out each breasoning individually with the short bc12 of the Javascript app, and in the "become immortal" Javascript app in Time Machine which activates the following technologies:
 - Experience events with the simulation
 - Real time travel (skip 24-hour timeport and be able to do time travel touch-ups)
 - Reality matches experience
@@ -149,7 +149,7 @@ swipl big_pedagogy1.pl
 - Bots representing people from simulation
  
 * as a single button "Initialise time saving simulation for use" which prepares one for the Time Saving simulation, within the simulation that allows you to catch up with assignments, have multiple lives and conduct businesses by inserting simulated and real days between days with the bc12 button.
-* See the breasonings and high distinctions needed each hour for the time-saving simulation, and breason each one out individually with `bc12.pl` using <a href="big_pedagogy1.md">big_pedagogy1.pl</a>.
+* See the breasonings and high distinctions needed each hour for the time-saving simulation, and breason each one out individually with the short `bc12` using <a href="big_pedagogy1.md">big_pedagogy1.pl</a>.
 
 * *NB.* Big Pedagogy may be used as training to get used to high distinctions, which are required for smooth running in the simulation. Experienced users may not use it, instead thinking of spiritual "keys" that indicate 108 arem and friendliness utterances before and after the 2 radio buttons to produce 16000 breasonings for a particular item.
 
