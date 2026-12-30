@@ -147,6 +147,11 @@ swipl big_pedagogy1.pl
 - Do simulation away from timeport
 - 24 hours each with breasonings high distinctions
 - Bots representing people from simulation
+- Weather is the same
+- Time to do with everything is the same
+- Everything is the same
+- Set whether to go to the same or a different day the next day at any time on that same day
+- No aberrations since start
  
 * as a single button "Initialise time saving simulation for use" which prepares one for the Time Saving simulation, within the simulation that allows you to catch up with assignments, have multiple lives and conduct businesses by inserting simulated and real days between days with the bc12 button.
 * See the breasonings and high distinctions needed each hour for the time-saving simulation, and breason each one out individually with the short `bc12` using <a href="big_pedagogy1.md">big_pedagogy1.pl</a>.
