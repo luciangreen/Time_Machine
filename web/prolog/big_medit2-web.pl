@@ -20,7 +20,7 @@ experience('Bots representing people from simulation').
 experience('Weather is the same').
 experience('Time to do with everything is the same').
 experience('Everything is the same').
-experience('Set whether to go to the same or a different day the next day at any time on that same day').
+experience('Set whether to go to the same or a different day the next day before midday on that same day').
 experience('No aberrations since start').
 
 texttobr2 :-
