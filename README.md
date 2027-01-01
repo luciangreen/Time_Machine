@@ -150,7 +150,7 @@ swipl big_pedagogy1.pl
 - Weather is the same
 - Time to do with everything is the same
 - Everything is the same
-- Set whether to go to the same or a different day the next day at any time on that same day
+- Set whether to go to the same or a different day the next day before midday on that same day
 - No aberrations since start
  
 * as a single button "Initialise time saving simulation for use" which prepares one for the Time Saving simulation, within the simulation that allows you to catch up with assignments, have multiple lives and conduct businesses by inserting simulated and real days between days with the bc12 button.

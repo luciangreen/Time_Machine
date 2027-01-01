@@ -83,7 +83,7 @@ This button is under **Become immortal.** It breasons out 16,000 breasonings (20
 10. Weather is the same
 11. Time to do with everything is the same
 12. Everything is the same
-13. Set whether to go to the same or a different day the next day at any time on that same day
+13. Set whether to go to the same or a different day the next day before midday on that same day
 14. No aberrations since start
 
 **What it is for.** In Lucian Green's meditation practice, these events set up the Time Saving simulation, within the simulation. The Time Saving simulation is intended for catching up with assignments, having multiple lives and conducting businesses, by inserting simulated and real days between days.
